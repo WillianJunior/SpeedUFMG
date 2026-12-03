@@ -13,6 +13,27 @@ Histórico de eventos com o cluster, e suas soluções
 **Observações:** 
 -->
 
+## 2026-12-03
+**Evento:** GPU da `gorgona3` caiu do bus.
+
+**Maquinas afetadas:** `gorgona3`
+
+**Causa:** Ainda desconhecida...
+
+**Resolução:** Nova tentativa: limitação de clock máximo para redução de carga trainsiente. 
+Configurações aplicadas até o momento:
+```bash
+# pela bios: max pcie gen1
+nvidia-smi -pl 450       # max power draw: 450W
+nvidia-smi -lgc 210,2400 # max frequency:  2400MHz
+```
+
+**Observações:** Funcionando a 7 dias com um bom volume de carga. Mesma configuração das outras gorgonas 3090. Gorgonas 3090 funcionando a mais de 30 dias continuamente, sem problemas.
+Nova tentativa: redução da frequência máxima (evitar picos de boost de frequência).
+TODO: análise comparativa da configuração da `gorgona3` vs `gorgona10`.
+
+
+
 ## 2025-12-02
 **Evento:** GPU caindo do bus, mesmo com pcie gen1 apenas...
 
