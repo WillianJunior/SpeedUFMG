@@ -13,6 +13,27 @@ Histórico de eventos com o cluster, e suas soluções
 **Observações:** 
 -->
 
+## 2025-12-02
+**Evento:** GPU caindo do bus, mesmo com pcie gen1 apenas...
+
+**Maquinas afetadas:** `medusa5`
+
+**Causa:** desconhecida ainda...
+
+**Resolução:** Nope[2]....
+
+**Observações:** `medusa6` ainda funcionando. `medusa5` perdeu uma GPU após 2 dias de uso. `gorgona3` continua funcionando, porém com uma carga maior (mais jobs rodam nela). Redução de velocidade do PCIe para gen1 parece ter melhorado o tempo entre falhas.
+
+Nova tentativa: reduzir gasto máximo de energia.
+Usando `nvidia-smi -pl 450`. 450W é o mesmo limite da 3090 Ti e da 4090 (que ainda não falhou após PCIe gen1).
+Aplicado na `medusa6`
+
+Nova tentativa [2]: downgrade do driver para 580 (hail mary). Esse é o mesmo das 3090 T1 e 4090.
+Aplicado na `medusa3`, junto com PCIe gen1.
+
+Nova tentativa [3]: upgrade do driver para 620 (hail mary). Anterior: 610.
+Aplicado na `medusa5`, junto com PCIe gen1.
+
 ## 2026-11-24
 **Evento:** Várias GPUs continuam caindo do bus: NVRM: Xid 79
 
