@@ -13,6 +13,17 @@ Histórico de eventos com o cluster, e suas soluções
 **Observações:** 
 -->
 
+## 2026-12-07
+**Evento:** GPU da `gorgona3` caiu do bus.
+
+**Maquinas afetadas:** `gorgona3`
+
+**Causa:** Ainda desconhecida...
+
+**Resolução:** Reboot.
+
+**Observações:** Conseguiu apenas 3 dias de uso ininterrupto....
+
 ## 2026-12-03
 **Evento:** GPU da `gorgona3` caiu do bus.
 
