@@ -20,7 +20,7 @@ Histórico de eventos com o cluster, e suas soluções
 
 **Causa:** Ainda desconhecida...
 
-**Resolução:** Reboot.
+**Resolução:** Reseating da gpu e do cabo de energia. Reboot.
 
 **Observações:** Conseguiu apenas 3 dias de uso ininterrupto....
 
